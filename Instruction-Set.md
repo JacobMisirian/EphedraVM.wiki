@@ -6,8 +6,8 @@ Ephedra Instructions are 64-bit fixed length. Each Instruction has an 8-bit opco
 
 Here is a table of Instructions:
 
-| Syntax                    |  C - Code        | Description                                                       |
-| ------------------------- | ---------------- | ----------------------------------------------------------------- |
+| Syntax                       |  C - Code        | Description                                                       |
+| ---------------------------- | ---------------- | ----------------------------------------------------------------- |
 | `add <Rx>`                  | `rx++;`                | Increments the value of the register.                       |
 | `add <Rx>, <int>`           | `rx += i;`             | Adds the given integer to the value of the register.        |
 | `jmp <lbl>`                 | `goto lbl;`            | Jumps to the given label.                                   |
