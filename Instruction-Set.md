@@ -13,3 +13,9 @@ Here is a table of Instructions:
 | `jmp <lbl>`                 | `goto lbl;`            | Jumps to the given label.                                   |
 | `jmp <int>`                 | `void *ptr = (void *)i; goto *ptr;` | Jumps to the given memory address.             |
 | `lddw <Rx>, <Ry>`           | `rx = (uint16_t *)ry;` | Loads a DWORD from the memory location in Ry to Rx.         |
+| `lddwi <Rx>, <int>`         | `rx = (uint16_t *)i;`  | Loads a DWORD from the specified memory address.            |
+| `ldw <Rx>, <Ry>`            | `rx = (uint8_t *)ry;`  | Loads a WORD from the memory location in Ry to Rx.          |
+| `ldwi <Rx>, <int>`          | `rx = (uint8_t *)i;`   | Loads a WORD from the specified memory address.             |
+| `mov <Rx>, <Ry>`            | `rx = ry;`             | Moves the value from Ry to Rx.                              |
+| `stdw <Rx>, <Ry>`           | `*p = rx; p[0] = ry;`  | Stores the WORD from Ry into the memory location at Rx.     |
+| `stdwi <int>, <Rx>`         | `*p = i; p[0] = rx;`   | Stores the WORD from Rx into the specified memory address.  |
