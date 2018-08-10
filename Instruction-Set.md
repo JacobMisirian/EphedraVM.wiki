@@ -8,8 +8,8 @@ Here is a table of Instructions:
 
 | Syntax                       |  C - Code        | Description                                                       |
 | ---------------------------- | ---------------- | ----------------------------------------------------------------- |
-| 'dec <Rx>'                  | 'rx--;'                | Decrements the value of the register.                       |
-| 'dec <Rx>, <int>`           | 'rx -= i;'             | Subtracts the given integer from the value of the register. |
+| `dec <Rx>`                  | 'rx--;'                | Decrements the value of the register.                       |
+| `dec <Rx>, <int>`           | 'rx -= i;'             | Subtracts the given integer from the value of the register. |
 | `inc <Rx>`                  | `rx++;`                | Increments the value of the register.                       |
 | `inc <Rx>, <int>`           | `rx += i;`             | Adds the given integer to the value of the register.        |
 | `jmp <lbl>`                 | `goto lbl;`            | Jumps to the given label.                                   |
